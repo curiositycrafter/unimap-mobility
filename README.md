@@ -48,12 +48,12 @@ A neural network that sorts water samples into three classes (potable, moderatel
 - **Model:** a dense network with 3 inputs, hidden layers of 500 (ReLU), 100 (sigmoid) and 50 (sigmoid) neurons, and a 3-neuron softmax output. Trained with Adam and categorical cross-entropy for 150 epochs, batch size 100.
 - **Result:** 99.46% training accuracy and 99.26% validation accuracy. The slides include the accuracy and loss curves.
 
-Team: the slides name the presenter only as "Team 1" (members TO CONFIRM). Presented 2 October 2025.
+Team: the slides credit "Team 1". Presented 2 October 2025.
 
 Files:
 - `water-quality-classification-slides.pdf`: the presentation (11 slides), exported to PDF from the final PowerPoint version.
 
-The dataset (EC, pH and TDS readings, 10,800 rows) is not included because I couldn't confirm its source or licence (TO CONFIRM).
+The dataset (EC, pH and TDS readings, 10,800 rows) is not included because I couldn't confirm its source or licence.
 
 ## About these files
 
