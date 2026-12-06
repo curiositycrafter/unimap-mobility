@@ -57,4 +57,4 @@ The dataset (EC, pH and TDS readings, 10,800 rows) is not included because I cou
 
 ## About these files
 
-Only the reports and slides were kept. The code ran inside an Ubuntu virtual machine whose disk is no longer on my laptop, so there is nothing here to run.
+Only the reports and slides were kept. The ROS work ran inside an Ubuntu virtual machine whose disk is no longer on my laptop, and the other code didn't survive either, so there is nothing here to run.

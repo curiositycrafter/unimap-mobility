@@ -7,4 +7,4 @@ I went to Universiti Malaysia Perlis (UniMAP) in Malaysia twice on the SRIT UniM
 | [2024](2024/) | October | A short note. The work from this trip is not kept. |
 | [2025](2025/) | September to October | A ROS robot and SLAM report, Air Orchestra (gesture music on a Raspberry Pi Pico W) and a water quality classifier, as reports and slides. |
 
-I did most of the work inside Ubuntu virtual machines whose disks are gone, so only documents survive. There is no code to run.
+The ROS work ran inside Ubuntu virtual machines whose disks are gone, and the rest of the code didn't survive either, so only the documents are kept. There is no code to run.
